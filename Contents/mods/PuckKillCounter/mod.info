@@ -1,3 +1,3 @@
 name=Kill Counter Fix for [SVRP] ClassicBows (unofficial)
 id=PuckKillCounter
-description=Fixes the vanilla "Zombies Killed" stat in B42 MP: credits arrow/crossbow kills to the real shooter, keeps a persistent total in ModData and updates the vanilla character screen instantly. Inspired by Zombie Kill Counter Fix (B42) by Rick Grimes; arrow attribution uses [SVRP] ClassicBows. Safe to add or remove mid-game; fully restart PZ after enabling.
+description=Fixes the vanilla "Zombies Killed" stat in B42 MP: credits arrow/crossbow kills to the real shooter, keeps a persistent total in ModData and updates the vanilla character screen instantly. Inspired by Zombie Kill Counter Fix (B42) by Rick Grimes; arrow attribution uses [SVRP] ClassicBows. Safe to add or remove mid-game; fully restart PZ after enabling. Source: github.com/andregil003/Kill-Counter-Fix-for-SVRP-ClassicBows | Profile: github.com/andregil003.

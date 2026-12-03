@@ -53,3 +53,7 @@ Files live in `Zomboid/Workshop/PuckKillCounter/`. `workshop.txt` already contai
 ## License
 
 MIT — see `LICENSE`.
+
+## Author
+
+Jorge Andre Gil Leonardo — [GitHub profile](https://github.com/andregil003).

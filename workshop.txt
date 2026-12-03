@@ -19,5 +19,9 @@ description=
 description=[b]Credits[/b]
 description=-Inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3745449186]Zombie Kill Counter Fix (B42)[/url] by Rick Grimes.
 description=-Arrow attribution uses the network command from [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3776949545][SVRP] ClassicBows[/url]. No files or code from either mod are included.
+description=
+description=[b]Source / GitHub[/b]
+description=-Full source, changelog and build instructions: [url=https://github.com/andregil003/Kill-Counter-Fix-for-SVRP-ClassicBows]andregil003/Kill-Counter-Fix-for-SVRP-ClassicBows[/url]
+description=-GitHub profile: [url=https://github.com/andregil003]github.com/andregil003[/url]
 tags=Build 42;Multiplayer;Weapons
 visibility=public
