@@ -1,0 +1,23 @@
+version=1
+id=3849950638
+title=Kill Counter Fix for [SVRP] ClassicBows (unofficial)
+description=[b]Kill Counter Fix for [SVRP] ClassicBows[/b] fixes the vanilla "Zombies Killed" stat in Build 42 multiplayer, where projectile kills (arrows, crossbow bolts) are often not credited and the counter can be wiped on server restart.
+description=
+description=[b]How it works[/b]
+description=-Hooks OnZombieDead and credits each kill to the actual shooter.
+description=-Melee hits: uses IsoZombie.lastPlayerHit.
+description=-Arrow / crossbow hits: reads shooterOnlineID from the [SVRP] ClassicBows "HitZombie" command, so the kill goes to the player who fired - never to someone standing nearby.
+description=-Keeps its own total in player ModData, survives restarts, and writes it back into the vanilla stat. No separate UI: the number shows where vanilla shows it.
+description=-Sends a client command so the character screen updates immediately, without rejoining.
+description=
+description=[b]Compatibility[/b]
+description=-Made and tested on Build 42.22.2 - singleplayer and multiplayer (host or dedicated).
+description=-Safe to add mid-game: no items, tiles or map data are created, so existing saves are unaffected. Fully restart PZ after enabling it in the Mods menu.
+description=-No items, maps, tiles, textures, Java loaders or hard dependencies.
+description=-Optional: [SVRP] ClassicBows enables precise arrow attribution. Without it, direct-hit kills still count.
+description=
+description=[b]Credits[/b]
+description=-Inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3745449186]Zombie Kill Counter Fix (B42)[/url] by Rick Grimes.
+description=-Arrow attribution uses the network command from [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3776949545][SVRP] ClassicBows[/url]. No files or code from either mod are included.
+tags=Build 42;Multiplayer;Weapons
+visibility=public
